@@ -1,0 +1,40 @@
+//Funcion del Componente
+const MiComponente = () => {
+  //let nombre = "Victor";
+  //let web ="Victorroblesweb.es";
+  //
+
+  let usuario = {
+    nombre: "Victor",
+    apellidos: "Robles",
+    web: "victorroblesweb.es",
+  };
+
+  return (
+    <div>
+      <hr />
+      <h2>Componente Creado</h2>
+      <h3>Datos del Usuario</h3>
+      <ul>
+        <li>
+          nombre <strong>{usuario.nombre}</strong>
+        </li>
+        <li>
+          nombre <strong>{usuario.apellidos}</strong>
+        </li>
+        <li>
+          nombre <strong>{usuario.web}</strong>
+        </li>
+      </ul>
+      <p>Este es mi primer componente</p>
+      <ul>
+        <li>React</li>
+        <li>Angular</li>
+        <li>Vue</li>
+      </ul>
+    </div>
+  );
+};
+
+//exportar el componente
+export default MiComponente;
