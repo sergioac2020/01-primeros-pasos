@@ -14,7 +14,7 @@ const MiComponente = () => {
     <div>
       <hr />
       <h2>COMPONENTE CREADO</h2>
-      <h3>DATOS DEL USUARIO</h3>
+      <h3>EL USUARIO Y SUS DATOS</h3>
       <ul>
         <li>
           nombre <strong>{usuario.nombre}</strong>
