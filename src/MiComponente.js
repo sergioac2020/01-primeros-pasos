@@ -26,7 +26,7 @@ const MiComponente = () => {
           nombre <strong>{usuario.web}</strong>
         </li>
       </ul>
-      <p>Este es mi primer componente</p>
+      <p>ESTE ES MI PRIMER COMPONENTE</p>
       <ul>
         <li>React</li>
         <li>Angular</li>

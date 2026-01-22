@@ -5,7 +5,7 @@ export const SegundoComponente = () => {
 
   return (
     <div className="segundo-componente">
-      <h1>Listado de Libros</h1>
+      <h1>LISTADO DE LIBROS</h1>
       {libros.length >= 1 ? (
         <ul>
           {libros.map((libro, indice) => {
