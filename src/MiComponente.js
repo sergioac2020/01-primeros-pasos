@@ -5,9 +5,9 @@ const MiComponente = () => {
   //
 
   let usuario = {
-    nombre: "Victor",
-    apellidos: "Robles",
-    web: "victorroblesweb.es",
+    nombre: "Juan",
+    apellidos: "Perez",
+    web: "JuanPerezweb.es",
   };
 
   return (
