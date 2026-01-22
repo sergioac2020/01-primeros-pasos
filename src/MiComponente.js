@@ -13,8 +13,8 @@ const MiComponente = () => {
   return (
     <div>
       <hr />
-      <h2>Componente Creado</h2>
-      <h3>Datos del Usuario</h3>
+      <h2>COMPONENTE CREADO</h2>
+      <h3>DATOS DEL USUARIO</h3>
       <ul>
         <li>
           nombre <strong>{usuario.nombre}</strong>
