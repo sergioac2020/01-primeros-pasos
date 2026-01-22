@@ -27,6 +27,7 @@ const MiComponente = () => {
         </li>
       </ul>
       <p>ESTE ES MI PRIMER COMPONENTE</p>
+      <p>DESARROLLADO EN REACT</p>
       <ul>
         <li>React</li>
         <li>Angular</li>
