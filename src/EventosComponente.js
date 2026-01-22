@@ -24,6 +24,7 @@ export const EventosComponente = () => {
   return (
     <div>
       <h1>Eventos en React</h1>
+      <h2>Prueba de comportamiento para git</h2>
       <p>
         {/*Evento Click*/}
         <button onClick={(e) => hasDadoClick(e, "Victor")}>Dame click</button>
