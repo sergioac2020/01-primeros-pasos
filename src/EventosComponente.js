@@ -27,12 +27,12 @@ export const EventosComponente = () => {
       <h2>Prueba de comportamiento para git</h2>
       <p>
         {/*Evento Click*/}
-        <button onClick={(e) => hasDadoClick(e, "Victor")}>Dame click</button>
+        <button onClick={(e) => hasDadoClick(e, "Victor")}>DAME CLICK</button>
       </p>
 
       <p>
         {/*Evento DoubleClick*/}
-        <button onDoubleClick={hasDobleClick}>Dame doble click</button>
+        <button onDoubleClick={hasDobleClick}>DAME DOBLE CLICK</button>
       </p>
 
       <div
