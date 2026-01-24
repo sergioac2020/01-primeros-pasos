@@ -14,7 +14,7 @@ const MiComponente = () => {
     <div>
       <hr />
       <h2>COMPONENTE CREADO</h2>
-      <h3>TEXTO VENTANASMAYUSCULA</h3>
+      <h3>TEXTO TEXTO MODIFICADO POR COLABORADO</h3>
       <ul>
         <li>
           nombre <strong>{usuario.nombre}</strong>
